@@ -1,0 +1,26 @@
+# Virtual environment
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment variables
+.env
+
+# IDE settings
+.vscode/
+.idea/
+
+# Testing cache
+.pytest_cache/
+
+# Model weights and checkpoints
+checkpoints/
+*.pt
+*.pth
+
+# Training logs
+runs/
+logs/
